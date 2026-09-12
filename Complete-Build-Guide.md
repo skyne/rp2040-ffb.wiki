@@ -43,10 +43,13 @@ A complete force feedback steering wheel with:
 - Hall effect steering sensor (no potentiometer wear)
 - Dual motor force feedback
 - Logitech pedals support
-- Button panel with 10 buttons + 4 encoders
-- LED shift lights
-- Optional TFT display
 - USB HID (plug & play)
+- **Optional add-ons** (not required for basic operation):
+  - Button panel (10+ buttons - customizable)
+  - Rotary encoders (0-4, for menus - optional)
+  - LED shift lights (WS2812 strip - optional)
+  - TFT display (dashboard - optional)
+  - E-paper status panel (optional)
 
 ### Project Cost Estimate
 
@@ -98,16 +101,20 @@ Download the latest BOM: [Coming Soon - hardware/BOM.csv]
 | MCP23017 I²C module | 2 | AliExpress | "MCP23017 slim module" |
 | ADS1115 ADC module | 1 | Amazon, AliExpress | 16-bit ADC |
 
-#### Recommended (Better experience):
+#### Optional (Enhanced Features - NOT Required):
 
-| Part | Qty | Where to Buy | Notes |
-|------|-----|--------------|-------|
-| WS2812B LED strip | 1 (11 LEDs) | Amazon | Shift lights |
-| ILI9341 TFT display | 1 | Amazon, AliExpress | 2.4" or 2.8" |
-| EC12 rotary encoders | 4 | Amazon, AliExpress | Menu navigation |
-| Illuminated buttons (TSD-1166) | 10 | AliExpress | LED feedback |
-| E-paper display 3.7" | 1 | AliExpress | Base status (WeAct Studio) |
-| ADXL345 accelerometer | 1 | Amazon | Gravity-based init |
+**These are optional add-ons. The wheel works perfectly without them!**
+
+| Part | Qty | Where to Buy | Purpose | Priority |
+|------|-----|--------------|---------|----------|
+| WS2812B LED strip | 1 (11 LEDs) | Amazon | Shift lights (visual feedback) | Medium |
+| EC12 rotary encoders | 1-4 | Amazon, AliExpress | Menu navigation (can use buttons) | Low |
+| Illuminated buttons | 10 | AliExpress | Button LED feedback | Low |
+| ILI9341 TFT display | 1 | Amazon, AliExpress | Dashboard display | Low |
+| E-paper display 3.7" | 1 | AliExpress | Base status panel | Low |
+| ADXL345 accelerometer | 1 | Amazon | Gravity init (not tested) | Very Low |
+
+**Note:** You can build a fully functional wheel with just the "Must-Haves" above. Add optional parts later if desired.
 
 #### Power & Wiring:
 

@@ -27,7 +27,7 @@ This guide compares rp2040-ffb to commercial alternatives to help you decide.
 | Feature | rp2040-ffb | Logitech DFGT/G25/G27/G29/G920/G923 |
 |---------|------------|-------------------------------------|
 | **Price** | $350-550 (DIY) | $80-400 (used/new, DFGT cheapest) |
-| **FFB Strength** | Same (uses same motors) | Same |
+| **FFB Strength** | TBD (Coming Soon) | ~2.5 Nm |
 | **FFB Quality** | Customizable firmware | Fixed Logitech firmware |
 | **Steering Sensor** | MLX90363 hall (G920/G923) or encoder (G25/G27/G29) | Optical encoder (G25/27/29) or hall (G920/23) |
 | **Pedals** | Logitech pedals | Same |
@@ -53,7 +53,7 @@ This guide compares rp2040-ffb to commercial alternatives to help you decide.
 | Feature | rp2040-ffb | Thrustmaster T300/TX |
 |---------|------------|----------------------|
 | **Price** | $350-550 (DIY) | $400-500 (new) |
-| **FFB Strength** | ~3 Nm | ~4 Nm |
+| **FFB Strength** | TBD (Coming Soon) | ~4 Nm |
 | **FFB Quality** | Customizable | Good (fixed firmware) |
 | **Drive System** | Gear (noisy) | Belt (quieter) |
 | **Sensor** | Hall effect | Encoder |
@@ -76,10 +76,10 @@ This guide compares rp2040-ffb to commercial alternatives to help you decide.
 | Feature | rp2040-ffb | Fanatec CSL DD |
 |---------|------------|----------------|
 | **Price** | $350-550 (DIY) | $700-1200 (base + wheel + pedals) |
-| **FFB Strength** | ~3 Nm | 5-8 Nm (upgradable) |
+| **FFB Strength** | TBD (Coming Soon) | 5-8 Nm (upgradable) |
 | **FFB Quality** | Good (gear-driven) | Excellent (direct drive) |
 | **Drive System** | Gear (18:1) | Direct drive (no gears) |
-| **Response Time** | ~10ms (good) | ~1ms (excellent) |
+| **Response Time** | TBD (Coming Soon) | ~1ms (excellent) |
 | **Detail/Fidelity** | Good | Excellent |
 | **Sensor** | Hall effect | Encoder |
 | **Ecosystem** | Open DIY | Fanatec ecosystem |
@@ -100,7 +100,7 @@ This guide compares rp2040-ffb to commercial alternatives to help you decide.
 | Feature | rp2040-ffb | Generic Chinese Wheel |
 |---------|------------|----------------------|
 | **Price** | $350-550 (DIY) | $150-250 |
-| **FFB Strength** | ~3 Nm (good) | ~1-2 Nm (weak) |
+| **FFB Strength** | TBD (Coming Soon) | ~1-2 Nm (weak) |
 | **FFB Quality** | Customizable | Poor (weak, notchy) |
 | **Build Quality** | Depends on builder | Low (plastic, cheap parts) |
 | **Sensor** | Hall effect (no wear) | Potentiometer (wears out) |
